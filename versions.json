@@ -1,0 +1,52 @@
+{
+    "releases": [
+        {
+            "version": "1.0",
+            "build": 6,
+            "builtUtc": "2026-11-29T00:34:54.2528331Z",
+            "sizeBytes": 459590662,
+            "androidVersionCode": 9,
+            "file": "downloads/claudilla-v1.0-build-0006.apk"
+        },
+        {
+            "version": "1.0",
+            "build": 5,
+            "builtUtc": "2026-11-28T19:10:01.1190059Z",
+            "sizeBytes": 459557650,
+            "androidVersionCode": 8,
+            "file": "downloads/claudilla-v1.0-build-0005.apk"
+        },
+        {
+            "version": "1.0",
+            "build": 4,
+            "builtUtc": "2026-11-28T18:45:29.0089407Z",
+            "sizeBytes": 459533766,
+            "androidVersionCode": 7,
+            "file": "downloads/claudilla-v1.0-build-0004.apk"
+        },
+        {
+            "version": "1.0",
+            "build": 3,
+            "builtUtc": "2026-11-28T16:34:22.6580471Z",
+            "sizeBytes": 459525598,
+            "androidVersionCode": 6,
+            "file": "downloads/claudilla-v1.0-build-0003.apk"
+        },
+        {
+            "version": "1.0",
+            "build": 2,
+            "builtUtc": "2026-11-28T15:06:33.977872Z",
+            "sizeBytes": 459504618,
+            "androidVersionCode": 4,
+            "file": "downloads/claudilla-v1.0-build-0002.apk"
+        },
+        {
+            "version": "1.0",
+            "build": 1,
+            "builtUtc": "2026-11-28T12:26:45.9756639Z",
+            "sizeBytes": 459398350,
+            "androidVersionCode": 2,
+            "file": "downloads/claudilla-v1.0-build-0001.apk"
+        }
+    ]
+}
